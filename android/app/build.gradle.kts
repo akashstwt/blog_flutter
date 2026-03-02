@@ -42,3 +42,6 @@ android {
 flutter {
     source = "../.."
 }
+
+// >> GIT_ALL_IN_ONE:preBuildStartApi
+// << GIT_ALL_IN_ONE:preBuildStartApi
